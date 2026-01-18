@@ -1,0 +1,7 @@
+[project]
+name = "cod-risk-scoring-engine"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []

@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.env
+.vscode/
+.idea/
+.DS_Store
+
+orders.csv
+user_orders.csv
+
+test.py
+test2.py
+test3.py
